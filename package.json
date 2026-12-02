@@ -21,7 +21,7 @@
   },
   "homepage": "https://github.com/ashikkumar23/api-testing-cypress#readme",
   "dependencies": {
-    "cypress": "^16.3.0"
+    "cypress": "^16.5.0"
   },
   "devDependencies": {
     "cypress-multi-reporters": "^2.1.0",
